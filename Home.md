@@ -1,1 +1,1 @@
-Welcome to the Moots wiki!
+[Vim_guide](https://github.com/huangboju/Moots/wiki/Vim_guide)
